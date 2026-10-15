@@ -1,0 +1,6 @@
+{
+  "name": "emporium",
+  "version": "0.1.0",
+  "description": "A mod for seeing what your Claude does in Claude Code, drawn from what it actually did.",
+  "types": "./types/index.d.ts"
+}
