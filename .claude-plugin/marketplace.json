@@ -84,6 +84,22 @@
       },
       "category": "development",
       "homepage": "https://github.com/Vvkmnn/claude-emporium/tree/main/plugins/claude-augur"
+    },
+    {
+      "name": "victrix",
+      "description": "Beta: a live plan lens beside the chat — where Claude is, what it rests on, what it just did, the snake",
+      "version": "0.3.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "Vvkmnn/claude-victrix-mod",
+        "path": "plugins/victrix",
+        "ref": "main"
+      },
+      "author": {
+        "name": "vvkmnn"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/Vvkmnn/claude-victrix-mod"
     }
   ]
 }
